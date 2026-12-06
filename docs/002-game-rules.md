@@ -43,10 +43,11 @@ All valid expression must sastisfy these rules:
 - Must have exactly one equals sign.
 - There must be at least 1 digit on both sides of the equation.
 - Both sides of the equation must evaluate to the same value.
-- Chaining operators (such as `+=`, `×÷`, `+++`) is not allowed, unless the operator is a `-` followed immediately by a digit or `-`. For example, `5 -+ 5` is not allowed, but `5 +-- 5` is allowed.
+- Chaining operators (such as `+=`, `×÷`, `+++`) is not allowed, but unary negation (like `-5`, `5 + -2`, `-25 + --15`) is allowed. 
 - In addition to the above, every statement must be a valid math expression.
 - `0` rules:
-    - No division or multiplication by `0`.
+    - No division by `0`.
+    - No multiplication involving `0`.
     - `0` cannot be prepended to another digit to add length. (Ex: `05` is not allowed)
 - The minimum length of an equation is 4 symbols.
 
@@ -54,7 +55,6 @@ All valid expression must sastisfy these rules:
 
 *NOTE: The scoring is very much in development.*
 
-- The game is scored 1 point per symbol used in the equation.
 - The minimum score is 1 point for a 4 symbol equation, and it scales up for every additional symbol.
 - Multi-digit number bonus is scored `n * n - n` for the amount of digits used (`n`).
 - Groupings which don't affect the outcome of the equation are disregarded in scoring. This includes:
