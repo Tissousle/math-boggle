@@ -141,9 +141,9 @@ The system shall generate boards using a random tile-generation process.
 
 The board-generation system shall respect the configured minimum tile proportions:
 
-- Digits: at least 35%.
-- Operators: at least 25%.
-- Equals signs: at least 16%.
+- Digits: at least 35% of the board.
+- Operators: at least 25% of the board.
+- Equals signs: at least 16% of the board.
 
 The remaining tile distribution is subject to the board-generation rules.
 

@@ -17,15 +17,13 @@ This lays out the board tile generation rules.
 
 *This might not be the final implementation.*
 
-Weight:
+**Digits `0-9`:** At least 35% of the board must be digits.
 
-**Digits `0-9`:** At least 35%
+**Operators `+, -, ×, ÷`:** At least 25% of the board must be operators.
 
-**Operators `+, -, ×, ÷`:** At least 25%
+**Equals signs `=`:** At least 16% of the board must be equals signs.
 
-**Equals signs:** At least 16%
-
-**Pure random:** The remaining.
+**Pure random:** The remaining percentage will be filled with a random choice of the three.
 
 ## Game Logic
 
