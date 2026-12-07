@@ -1,3 +1,47 @@
 module Game.Types where
 
---  TODO: Define Tile, Position, and Board
+-- Defining a digit
+data Digit
+    = D0
+    | D1
+    | D2
+    | D3
+    | D4
+    | D5
+    | D6
+    | D7
+    | D8
+    | D9
+    deriving (Eq, Ord, Enum, Bounded, Show)
+
+data Operation
+    = Plus
+    | Sub
+    | Mult
+    | Divi
+    deriving (Eq, Ord, Enum, Bounded, Show)
+
+data Tile
+    = Dig Digit
+    | Op Operation
+    | Equals
+    deriving (Eq, Ord, Show)
+
+data Position = Position
+    { row :: Int
+    , col :: Int
+    }
+    deriving (Eq, Ord, Show)
+
+type Board = [[Tile]]
+
+-- Convert a Tile to a Char representation of it.
+toChar :: Tile -> Char
+toChar tile = case tile of
+    Dig d -> toEnum (fromEnum d + fromEnum '0')
+    Op op -> case op of
+        Plus -> '+'
+        Sub -> '-'
+        Mult -> '×'
+        Divi -> '÷'
+    Equals -> '='
