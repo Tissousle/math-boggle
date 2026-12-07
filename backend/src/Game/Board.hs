@@ -56,8 +56,8 @@ listToRows n l =
 generateBoard :: Int -> IO Board
 generateBoard n = do
   let numTiles = n * n
-      digitAmnt = ceilPercent 50 numTiles
-      operatorAmnt = ceilPercent 20 numTiles
+      digitAmnt = ceilPercent 35 numTiles
+      operatorAmnt = ceilPercent 25 numTiles
       equalAmnt = ceilPercent 16 numTiles
       randomAmnt = numTiles - digitAmnt - operatorAmnt - equalAmnt
 
