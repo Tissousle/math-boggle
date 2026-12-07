@@ -40,7 +40,9 @@ library
     Game.Validation
 
   build-depends:
-    base ^>=4.20.2.0
+    base ^>=4.20.2.0,
+    list-shuffle,
+    random,
 
   default-language: GHC2024
 
