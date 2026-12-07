@@ -40,7 +40,9 @@ library
     Game.Validation
 
   build-depends:
-    base ^>=4.20.2.0
+    base ^>=4.20.2.0,
+    list-shuffle,
+    random,
 
   default-language: GHC2024
 
@@ -67,6 +69,7 @@ test-suite math-boggle-test
   type: exitcode-stdio-1.0
   main-is: Spec.hs
   hs-source-dirs: test
+  other-modules: TestBoard
   build-depends:
     base ^>=4.20.2.0,
     hspec,
