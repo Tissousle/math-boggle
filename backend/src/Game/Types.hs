@@ -15,10 +15,10 @@ data Digit
     deriving (Eq, Ord, Enum, Bounded, Show)
 
 data Operation
-    = Plus
-    | Sub
-    | Mult
-    | Divi
+    = Add
+    | Subtract
+    | Multiply
+    | Divide
     deriving (Eq, Ord, Enum, Bounded, Show)
 
 data Tile
@@ -40,8 +40,8 @@ toChar :: Tile -> Char
 toChar tile = case tile of
     Dig d -> toEnum (fromEnum d + fromEnum '0')
     Op op -> case op of
-        Plus -> '+'
-        Sub -> '-'
-        Mult -> '×'
-        Divi -> '÷'
+        Add -> '+'
+        Subtract -> '-'
+        Multiply -> '×'
+        Divide -> '÷'
     Equals -> '='

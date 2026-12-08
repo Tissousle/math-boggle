@@ -11,7 +11,7 @@ import System.Random
 -- Constructs a board filled with plus signs.
 -- Useful for testing.
 constructBoard :: Int -> Board
-constructBoard n = [[Op Plus | _ <- [1 .. n]] | _ <- [1 .. n]]
+constructBoard n = [[Op Add | _ <- [1 .. n]] | _ <- [1 .. n]]
 
 -- Gets the amount of tiles, based on percentage. (Rounded up)
 ceilPercent :: Int -> Int -> Int
@@ -19,8 +19,8 @@ ceilPercent percentage total =
   (percentage * total + 99) `div` 100
 
 -- Converts a board into a printable string.
-printableBoard :: Board -> String
-printableBoard board =
+renderBoard :: Board -> String
+renderBoard board =
   unlines [unwords [[toChar tile] | tile <- row] | row <- board]
 
 -- START IO FUNCTIONS --
