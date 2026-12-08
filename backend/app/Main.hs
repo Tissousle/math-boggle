@@ -6,7 +6,7 @@ printBoards :: Int -> IO ()
 printBoards 0 = return ()
 printBoards n = do
     board <- generateBoard 4
-    putStrLn $ printableBoard board
+    putStrLn $ renderBoard board
     printBoards (n - 1)
 
 main :: IO ()
