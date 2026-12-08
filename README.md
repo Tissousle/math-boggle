@@ -9,6 +9,7 @@ The [docs](./docs/) folder contains important documentation, such as:
 - `001-project-overview.md` — Overview of the project ([link](./docs/001-project-overview.md))
 - `002-game-rules.md` — Rules of the game ([link](./docs/002-game-rules.md))
 - `003-software-requirements.md` — Software requirements specification ([link](./docs/003-software-requirements.md))
+- `004-software-architecture.md` — Overview of the architecture of the project ([link](./docs/004-software-architecture.md))
 
 The [backend](./backend/) is written in Haskell:
 - The [Game](./backend/src/Game/) directory includes the game library. All game logic is in there.
