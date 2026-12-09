@@ -45,7 +45,7 @@ Contains the important shared types every file needs.
 - `Operation`: Represents a mathematical operation. `Add`, `Subtract`, `Multiply`, `Divide`
 - `Tile`: Represents a tile. Can be a `Digit`, `Operation`, or `Equals`.
 - `Position`: Represents a position on the board.
-- `Board`: Alias for `[[Tile]]`, a 2D array of tiles.
+- `Board`: Alias for `[[Tile]]`, a list of a list of tiles.
 
 - `toChar`: Takes a `Tile` and returns a `Char` representation of it.
 
@@ -67,8 +67,7 @@ TBD:
 
 Defines expression and equation representation. This is to be used in the Parser.
 
-TBD:
-- `Expression`: Represents a mathematical expression. Type: Abstract Syntax Tree (AST) (IMPLEMENTATION TBD)
+- `Expression`: Represents a mathematical expression. Type: AST. `Val Rational`, `ExprAdd Expression Expression`, ...
 - `Equation`: Represents a mathematical equation. Type: `Expression * Expression`
 
 TBD:
