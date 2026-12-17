@@ -2,8 +2,8 @@
 ## Math Boggle
 
 **Document Status:** Draft  
-**Version:** 0.1  
-**Last Updated:** December 5, 2026  
+**Version:** 0.1.1
+**Last Updated:** December 17, 2026  
 **Project:** Math Boggle
 
 ---
@@ -184,7 +184,7 @@ The system shall interpret consecutive digit tiles as a single multi-digit numbe
 
 **FR-010 — Equals Sign Count**
 
-A submitted equation shall contain exactly one equals sign.
+A submitted equation shall contain at least one equals sign.
 
 **FR-011 — Minimum Digit Count**
 
@@ -192,11 +192,11 @@ Each side of the equals sign shall contain at least one digit.
 
 **FR-012 — Mathematical Equality**
 
-The system shall accept an equation only if both sides evaluate to the same mathematical value.
+The system shall accept an equation only if every expression separated by an equals sign evaluate to the same mathematical value.
 
 **FR-013 — Expression Validity**
 
-Both sides of an equation shall conform to the supported mathematical expression syntax.
+All parts of an equation shall conform to the supported mathematical expression syntax.
 
 **FR-014 — Operator Restrictions**
 
@@ -417,3 +417,4 @@ The following decisions remain unresolved and must be clarified before their ass
 | Version | Date | Description |
 |---|---|---|
 | 0.1 | 2026-12-05 | Initial SRS draft based on game rules version 002. |
+| 0.1.1 | 2026-12-17 | Update Equation rules. |

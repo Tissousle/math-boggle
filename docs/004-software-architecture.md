@@ -46,12 +46,9 @@ Contains the important shared types every file needs.
 - `Tile`: Represents a tile. Can be a `Digit`, `Operation`, or `Equals`.
 - `Position`: Represents a position on the board.
 - `Board`: Alias for `[[Tile]]`, a list of a list of tiles.
-
-- `toChar`: Takes a `Tile` and returns a `Char` representation of it.
-
-TBD:
 - `Path`: Alias for `[Position]`
 
+- `toChar`: Takes a `Tile` and returns a `Char` representation of it.
 
 ### Game.Board:
 
@@ -68,7 +65,8 @@ TBD:
 Defines expression and equation representation. This is to be used in the Parser.
 
 - `Expression`: Represents a mathematical expression. Type: AST. `Val Rational`, `ExprAdd Expression Expression`, ...
-- `Equation`: Represents a mathematical equation. Type: `Expression * Expression`
+- `Equation`: Represents a mathematical equation. Type: `[Expression]`
+- `ExprToken`: Represents a list of mathematical operations. Type: `TokenVal Rational`, `TokenOp Operation`
 
 TBD:
 - `expressionToString`: Converts an `Expression` to a `String`.
@@ -78,6 +76,7 @@ TBD:
 
 Contains logic for parsing tile sequences into expressions and equations.
 
+- `tilesToExpressionTokens`: Converts `[Tile]` to an intermediate `[ExprToken]`
 TBD:
 - `pathToTiles`: Converts a `Path` to a `[Tile]` by indexing the board.
 - `tilesToExpression`: Converts `Path` to a `Maybe Expression`.

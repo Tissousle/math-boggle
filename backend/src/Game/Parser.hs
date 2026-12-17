@@ -21,8 +21,8 @@ handleUnaryMinus (TokenVal a : TokenOp Subtract : TokenVal c : ds) =
 handleUnaryMinus (a : rest) =
   a : handleUnaryMinus rest
 
-pathToExpressionTokens :: Path -> [ExprToken]
-pathToExpressionTokens path = helper path [digitToExprToken D0]
+tilesToExpressionTokens :: [Tile] -> [ExprToken]
+tilesToExpressionTokens path = helper path [digitToExprToken D0]
  where
   helper :: Path -> [ExprToken] -> [ExprToken]
   helper [] acc = reverse acc
