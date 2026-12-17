@@ -12,15 +12,31 @@ digitToExprToken d = TokenVal (toRational (fromEnum d))
 handleUnaryMinus :: [ExprToken] -> [ExprToken]
 handleUnaryMinus [] = []
 handleUnaryMinus [a] = [a]
-handleUnaryMinus (a : b : cs) = case a of
-  TokenVal z -> case b of
-    TokenOp Subtract ->
-      let
-        num = (-1 * z)
-       in
-        handleUnaryMinus (TokenVal num : cs)
-    _ -> a : b : cs
-  _ -> a : b : cs
+handleUnaryMinus [a, b] =
+  -- Handle cases like -4, -9
+  case a of
+    TokenVal a ->
+      case b of
+        TokenOp Subtract ->
+          [TokenVal (a * (-1))]
+handleUnaryMinus (a : b : c : ds) =
+  case a of
+    TokenVal z ->
+      case b of
+        TokenOp Subtract ->
+          case c of
+            TokenOp _ ->
+              let
+                num = (-1 * z)
+               in
+                handleUnaryMinus (TokenVal num : c : ds) -- Must do it recursively as we don't know how many minus signs there are
+            TokenVal _ ->
+              let
+                num = (-1 * z)
+               in
+                (TokenVal num : TokenOp Add : c : ds) -- No need for recursion since there's a digit.
+        _ -> a : b : c : ds
+    _ -> a : b : c : ds
 
 pathToExpressionTokens :: Path -> [ExprToken]
 pathToExpressionTokens path = helper path [digitToExprToken D0]
