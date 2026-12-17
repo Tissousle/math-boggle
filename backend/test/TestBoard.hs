@@ -9,8 +9,8 @@ testBoard = do
     describe "Game.Board" $ do
         it "constructs a board" $
             constructBoard 2
-                `shouldBe` [ [Op Plus, Op Plus]
-                           , [Op Plus, Op Plus]
+                `shouldBe` [ [Op Add, Op Add]
+                           , [Op Add, Op Add]
                            ]
 
         it "takes the correct ceiling of a percent" $ do
@@ -19,7 +19,7 @@ testBoard = do
             ceilPercent 16 16 `shouldBe` 3
 
         it "generates the right string" $
-            printableBoard (constructBoard 2)
+            renderBoard (constructBoard 2)
                 `shouldBe` "+ +\n+ +\n"
 
         it "converts a list to rows" $

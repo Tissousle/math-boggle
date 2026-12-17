@@ -35,6 +35,8 @@ data Position = Position
 
 type Board = [[Tile]]
 
+type Path = [Tile]
+
 -- Convert a Tile to a Char representation of it.
 toChar :: Tile -> Char
 toChar tile = case tile of
