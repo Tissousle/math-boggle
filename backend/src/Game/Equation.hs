@@ -17,6 +17,7 @@ data Expression
 data ExprToken
   = TokenVal Rational
   | TokenOp Operation
+  deriving (Eq, Show)
 
 -- Equation: Expression = Expression = ...
 type Equation = [Expression]
