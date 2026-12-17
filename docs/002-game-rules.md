@@ -38,9 +38,9 @@ All valid expression must sastisfy these rules:
     - Choose any adjacent (orthogonal or diagonal) tile to add to the equation.
     - Repeat the above step from the last added tile any number of times.
     - A tile may not be reused in the same equation.
-- Must have exactly one equals sign.
-- There must be at least 1 digit on both sides of the equation.
-- Both sides of the equation must evaluate to the same value.
+- Must have at least one equals sign.
+- There must be at least 1 digit on all parts of the equation.
+- All parts of the equation must evaluate to the same value.
 - Chaining operators (such as `+=`, `×÷`, `+++`) is not allowed, but unary negation (like `-5`, `5 + -2`, `-25 + --15`) is allowed. 
 - In addition to the above, every statement must be a valid math expression.
 - `0` rules:

@@ -47,14 +47,14 @@ testParser = do
         e = [Dig D1, Op Subtract, Op Subtract, Op Subtract, Dig D9]
        in
         do
-          pathToExpressionTokens a
+          tilesToExpressionTokens a
             `shouldBe` [TokenVal 0]
-          pathToExpressionTokens b
+          tilesToExpressionTokens b
             `shouldBe` [TokenVal 3, TokenOp Divide, TokenVal 1]
-          pathToExpressionTokens c
+          tilesToExpressionTokens c
             `shouldBe` [TokenVal 48, TokenOp Multiply, TokenVal 2, TokenOp Add, TokenVal 5]
           -- NOTE: test case d is this way due to the weird way we add D0 to the start in the function. it's equivalent and that's all that matters
-          pathToExpressionTokens d
+          tilesToExpressionTokens d
             `shouldBe` [TokenVal 0, TokenOp Add, TokenVal (-9), TokenOp Add, TokenVal 7]
-          pathToExpressionTokens e
+          tilesToExpressionTokens e
             `shouldBe` [TokenVal 1, TokenOp Add, TokenVal (-9)]
