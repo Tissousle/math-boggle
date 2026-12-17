@@ -15,8 +15,8 @@ evaluateExpression (ExprSub a b) = evaluateExpression a - evaluateExpression b
 evaluateExpression (ExprMul a b) = evaluateExpression a * evaluateExpression b
 evaluateExpression (ExprDiv a b) = evaluateExpression a / evaluateExpression b
 
-evaluateEquation :: Equation -> Bool
-evaluateEquation (a, b) =
-  if evaluateExpression a == evaluateExpression b
-    then True
-    else False
+-- evaluateEquation :: Equation -> Bool
+-- evaluateEquation (a, b) =
+--  if evaluateExpression a == evaluateExpression b
+--    then True
+--    else False

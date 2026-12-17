@@ -18,5 +18,5 @@ data ExprToken
   = TokenVal Rational
   | TokenOp Operation
 
--- Equation: Expression = Expression
-type Equation = (Expression, Expression)
+-- Equation: Expression = Expression = ...
+type Equation = [Expression]
