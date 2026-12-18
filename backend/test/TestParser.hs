@@ -38,7 +38,7 @@ testParser = do
           handleUnaryMinus d `shouldBe` [TokenVal (-3)]
           handleUnaryMinus e `shouldBe` [TokenVal 5, TokenOp Add, TokenVal 7]
 
-    it "creates a list of ExprTokens from a Path" $
+    it "creates a list of ExprTokens from a [Tile]" $
       let
         a = [Dig D0]
         b = [Dig D3, Op Divide, Dig D1]
