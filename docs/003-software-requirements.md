@@ -52,8 +52,8 @@ No prior knowledge of the implementation language is required to understand the 
 |---|---|
 | Tile | An individual square on the game board containing a mathematical symbol. |
 | Board | An N × N arrangement of tiles. |
-| Equation | A mathematical statement containing exactly one equals sign. |
-| Expression | A mathematical expression representing a value. |
+| Equation | A mathematical statement stating the equality of 2 or more expressions, separated by equals sign. |
+| Expression | A mathematical string of symbols that evaluate to a value. |
 | Submission | An equation submitted by a player for validation. |
 | Valid equation | An equation satisfying all applicable game rules. |
 | Duplicate | An equation already submitted by the same player during the current game, according to the duplicate rules. |
@@ -188,11 +188,11 @@ A submitted equation shall contain at least one equals sign.
 
 **FR-011 — Minimum Digit Count**
 
-Each side of the equals sign shall contain at least one digit.
+Each expression shall contain at least one digit.
 
 **FR-012 — Mathematical Equality**
 
-The system shall accept an equation only if every expression separated by an equals sign evaluate to the same mathematical value.
+The system shall accept an equation only if every expression separated by an equals sign evaluates to the same mathematical value.
 
 **FR-013 — Expression Validity**
 
@@ -418,3 +418,4 @@ The following decisions remain unresolved and must be clarified before their ass
 |---|---|---|
 | 0.1 | 2026-12-05 | Initial SRS draft based on game rules version 002. |
 | 0.1.1 | 2026-12-17 | Update Equation rules. |
+| 0.1.2 | 2026-12-30 | Update definitions, minimum digit count, and fix typo. |
