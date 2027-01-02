@@ -52,7 +52,7 @@ No prior knowledge of the implementation language is required to understand the 
 |---|---|
 | Tile | An individual square on the game board containing a mathematical symbol. |
 | Board | An N × N arrangement of tiles. |
-| Equation | A mathematical statement stating the equality of 2 or more expressions, separated by equals sign. |
+| Equation | A mathematical statement stating the equality of 2 or more expressions, separated by equals signs. |
 | Expression | A mathematical string of symbols that evaluate to a value. |
 | Submission | An equation submitted by a player for validation. |
 | Valid equation | An equation satisfying all applicable game rules. |
