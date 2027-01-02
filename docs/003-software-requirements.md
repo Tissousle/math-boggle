@@ -52,8 +52,8 @@ No prior knowledge of the implementation language is required to understand the 
 |---|---|
 | Tile | An individual square on the game board containing a mathematical symbol. |
 | Board | An N × N arrangement of tiles. |
-| Equation | A mathematical statement containing exactly one equals sign. |
-| Expression | A mathematical expression representing a value. |
+| Equation | A mathematical statement stating the equality of 2 or more expressions, separated by equals signs. |
+| Expression | A mathematical string of symbols that evaluate to a value. |
 | Submission | An equation submitted by a player for validation. |
 | Valid equation | An equation satisfying all applicable game rules. |
 | Duplicate | An equation already submitted by the same player during the current game, according to the duplicate rules. |
@@ -188,11 +188,11 @@ A submitted equation shall contain at least one equals sign.
 
 **FR-011 — Minimum Digit Count**
 
-Each side of the equals sign shall contain at least one digit.
+Each expression shall contain at least one digit.
 
 **FR-012 — Mathematical Equality**
 
-The system shall accept an equation only if every expression separated by an equals sign evaluate to the same mathematical value.
+The system shall accept an equation only if every expression separated by an equals sign evaluates to the same mathematical value.
 
 **FR-013 — Expression Validity**
 
@@ -236,6 +236,7 @@ The initial equivalence rules shall include:
 - Commutativity of multiplication.
 - Symmetry across the equals sign.
 - Reversal of equations involving only addition and multiplication, as specified by the game rules.
+- Certain groupings that do not affect the mathematical outcome of an equation, according to the game rules.
 
 Additional equivalence rules may be introduced in future versions.
 
@@ -257,41 +258,37 @@ The scoring system shall account for the number of symbols used in an equation.
 
 The scoring system shall support an additional bonus based on the number of digits used in multi-digit numbers.
 
-**FR-025 — Simplification-Aware Scoring**
-
-The scoring system shall support disregarding groupings that do not affect the mathematical outcome of an equation, according to the game rules.
-
-**FR-026 — Score Tracking**
+**FR-025 — Score Tracking**
 
 The system shall maintain a separate score for each player.
 
-**FR-027 — Score Updates**
+**FR-026 — Score Updates**
 
 The system shall update a player's score following an accepted submission.
 
 ## 3.6 Multiplayer
 
-**FR-028 — Simultaneous Gameplay**
+**FR-027 — Simultaneous Gameplay**
 
 The system shall permit all players in a game session to participate simultaneously.
 
-**FR-029 — Shared Board**
+**FR-028 — Shared Board**
 
 All players participating in the same game session shall use the same board.
 
-**FR-030 — Shared Rules**
+**FR-029 — Shared Rules**
 
 All players participating in the same game session shall use the same active ruleset.
 
-**FR-031 — Game Completion**
+**FR-030 — Game Completion**
 
 The system shall support the completion of a game session.
 
-**FR-032 — Winner Determination**
+**FR-031 — Winner Determination**
 
 Upon game completion, the system shall determine the winner based on player scores.
 
-**FR-033 — Game Results**
+**FR-032 — Game Results**
 
 The system shall provide the final scores and winner information to participating players.
 
@@ -418,3 +415,5 @@ The following decisions remain unresolved and must be clarified before their ass
 |---|---|---|
 | 0.1 | 2026-12-05 | Initial SRS draft based on game rules version 002. |
 | 0.1.1 | 2026-12-17 | Update Equation rules. |
+| 0.1.2 | 2026-12-30 | Update definitions, minimum digit count, and fix typo. |
+| 0.1.3 | 2027-01-01 | Merge FR-025 into FR-020 to account for new duplicate rules. |
